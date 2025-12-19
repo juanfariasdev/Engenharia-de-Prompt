@@ -1,0 +1,139 @@
+## Engenharia de Prompt: Guia Completo
+
+### Definição
+
+**Engenharia de prompt** é a prática sistemática de criar, estruturar e otimizar comandos e perguntas para modelos de linguagem de grande porte (LLMs) com o objetivo de obter respostas mais precisas, relevantes e de alta qualidade. É, essencialmente, a ciência de "conversar" com inteligência artificial de forma estratégica, orientando seu raciocínio para gerar melhores resultados.
+
+***
+
+### Quando Usar
+
+A engenharia de prompt é útil em praticamente qualquer situação envolvendo LLMs, mas é especialmente recomendada em:
+
+- **Desenvolvimento rápido de protótipos**: Quando você precisa testar soluções em horas, sem recursos para treinar modelos customizados
+
+- **Tarefas complexas e estruturadas**: Problemas que exigem análise crítica, resolução de problemas em etapas ou raciocínio elaborado
+
+- **Processos de negócio**: Otimização de fluxos de trabalho, geração de conteúdo, codificação e depuração de software
+
+- **Adaptação de modelos**: Quando você quer usar o mesmo modelo de IA em múltiplas tarefas e aplicações
+
+- **Casos com resultados variáveis**: Quando os resultados iniciais não são satisfatórios e você precisa refinar a abordagem
+
+***
+
+### Template (Framework P-A-C-F-T-R)
+
+Um framework completo e comprovado para estruturar seus prompts é o modelo **P-A-C-F-T-R**, que inclui:
+
+| Componente | Descrição | Obrigatório |
+|-----------|-----------|-----------|
+| **Persona** | Quem a IA deve ser ou qual papel deve assumir | Não, mas recomendado |
+| **Ação** | O que exatamente a IA deve fazer | Sim |
+| **Contexto** | Informações de fundo necessárias para entender a tarefa | Sim (para tarefas complexas) |
+| **Formato** | Como a resposta deve ser apresentada | Recomendado |
+| **Tom** | Qual tom ou estilo a resposta deve ter | Não, mas recomendado |
+| **Restrições** | Limitações ou o que evitar | Conforme necessário |
+
+**Nota importante**: Para tarefas simples, apenas Ação, Contexto e Formato podem ser suficientes.
+
+***
+
+### Exemplo Prático
+
+Aqui está um exemplo de prompt bem estruturado aplicando o framework P-A-C-F-T-R:
+
+```markdown
+### Persona
+Você é um engenheiro de software sênior com expertise em Node.js e arquitetura de sistemas.
+
+### Ação
+Analise o código abaixo e identifique problemas de performance e segurança.
+
+### Contexto
+Este é um endpoint de API REST que processa requisições de usuários em um sistema SaaS com alto volume de tráfego (1000+ req/s).
+
+### Formato
+Forneça a resposta em um documento estruturado com:
+- Problemas identificados (lista com severidade)
+- Código refatorado
+- Explicação das melhorias
+
+### Tom
+Seja técnico mas acessível, como se estivesse mentorand um desenvolvedor junior.
+
+### Restrições
+- Não suira bibliotecas proprietárias
+- Mantenha compatibilidade com Node.js 21+
+- Máximo 500 linhas de código novo
+
+---
+
+[AQUI VOCÊ COLA SEU CÓDIGO]
+```
+
+***
+
+### Vantagens
+
+- ✅ **Resultados mais precisos**: Instruções claras e estruturadas eliminam ambiguidades e produzem respostas alinhadas ao objetivo.
+
+- ✅ **Maior controle e previsibilidade**: Desenvolvedores podem ditar com mais precisão o comportamento dos sistemas de IA.
+
+- ✅ **Eficiência de recursos**: Reduz a necessidade de correções e ajustes posteriores, economizando tempo e processamento.
+
+- ✅ **Flexibilidade**: O mesmo modelo pode ser adaptado para múltiplas tarefas e aplicações diferentes.
+
+- ✅ **Economia de tokens**: Especialmente ao estruturar bem o prompt e evitar redundâncias (como traduzir para inglês antes de enviar).
+
+- ✅ **Rápida prototipagem**: Permite experimentar soluções em horas sem necessidade de fine-tuning ou treinamento de modelos.
+
+- ✅ **Experiência do usuário melhorada**: Prompts bem projetados geram respostas mais relevantes e úteis.
+
+***
+
+### Desvantagens
+
+- ❌ **Uso intensivo de recursos**: Técnicas avançadas podem exigir recursos computacionais substanciais para otimizar performance.
+
+- ❌ **Equilibrio complexo**: Encontrar o balanço entre especificidade e flexibilidade é desafiador.
+
+- ❌ **Requer experimentação constante**: Não existe fórmula única; é um processo iterativo que exige testes e refinamento.
+
+- ❌ **Limitado por contexto do modelo**: LLMs têm limites de tokens e podem "esquecer" informações em conversas longas.
+
+- ❌ **Erros de interpretação**: Mesmo com boa estrutura, modelos podem interpretar ambiguidades de formas inesperadas.
+
+- ❌ **Custo com versioning**: Manter rastreamento e versionamento de prompts que funcionam bem adiciona complexidade operacional.
+
+***
+
+### Dicas Práticas Complementares
+
+- **Comece simples**: Inicie com prompts básicos e adicione complexidade gradualmente conforme necessário.
+
+- **Use separadores claros**: Empregue `###` ou tags XML para separar seções do prompt.
+
+- **Seja específico e descritivo**: Quanto mais detalhado, melhores os resultados.
+
+- **Foque no que fazer, não no que evitar**: Diga explicitamente o que você quer, não apenas o que não quer.
+
+- **Use exemplos (Few-shot learning)**: Forneça exemplos de entrada/saída esperada.
+
+- **Estruture com Markdown**: Use títulos, listas e formatação para melhorar legibilidade.
+
+- **Considere usar inglês**: Reduz tokens e evita erros de tradução para modelos treinados principalmente em inglês.
+
+***
+
+### Técnicas Avançadas Mencionadas
+
+Algumas técnicas que complementam a engenharia de prompt incluem:
+
+- **Chain of Thought (CoT)**: Solicitar que a IA "pense em etapas" para resolver problemas complexos.
+
+- **Tree of Thought (ToT)**: Generalizar a CoT para explorar múltiplos caminhos de raciocínio.
+
+- **Self-Refinement**: IA gera resposta, critica a si mesma e melhora iterativamente.
+
+- **Prompting Maiêutico**: Solicitar explicações sobre respostas já fornecidas.
