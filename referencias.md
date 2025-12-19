@@ -146,3 +146,36 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 ### Chain of Thought
 - [https://www.datacamp.com/tutorial/chain-of-thought-prompting](https://www.datacamp.com/tutorial/chain-of-thought-prompting)
 - [https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/](https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/)
+
+### Prompt 2 Passos
+- [https://www.godofprompt.ai/blog/want-better-ai-results](https://www.godofprompt.ai/blog/want-better-ai-results)
+- [https://www.datacamp.com/tutorial/prompt-chaining-llm](https://www.datacamp.com/tutorial/prompt-chaining-llm)
+- [https://campus.datacamp.com/courses/prompt-engineering-with-the-openai-api/advanced-prompt-engineering-strategies?ex=5](https://campus.datacamp.com/courses/prompt-engineering-with-the-openai-api/advanced-prompt-engineering-strategies?ex=5)
+- [https://www.linkedin.com/posts/ronnieparsons_the-2-step-ai-prompt-pattern-activity-7270242361794846722-Fcj6](https://www.linkedin.com/posts/ronnieparsons_the-2-step-ai-prompt-pattern-activity-7270242361794846722-Fcj6)
+- [https://www.reddit.com/r/PromptEngineering/comments/1otterm/so_i_dwelled_into_prompt_engineering_for_the/](https://www.reddit.com/r/PromptEngineering/comments/1otterm/so_i_dwelled_into_prompt_engineering_for_the/)
+- [https://www.youtube.com/watch?v=sTruFeIO0iA](https://www.youtube.com/watch?v=sTruFeIO0iA)
+- [https://idratherbewriting.com/ai/prompt-engineering-iterative-chain-of-thought.html](https://idratherbewriting.com/ai/prompt-engineering-iterative-chain-of-thought.html)
+- [https://www.geekytech.co.uk/multi-step-instructions-that-llms-can-follow/](https://www.geekytech.co.uk/multi-step-instructions-that-llms-can-follow/)
+- [https://www.wholewhale.com/tips/guide-to-refining-prompts-ai-prompts-terms/](https://www.wholewhale.com/tips/guide-to-refining-prompts-ai-prompts-terms/)
+- [https://www.reddit.com/r/AI_Agents/comments/1jv6gke/4_prompt_patterns_that_transformed_how_i_use_llms/](https://www.reddit.com/r/AI_Agents/comments/1jv6gke/4_prompt_patterns_that_transformed_how_i_use_llms/)
+- [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+- [https://imasters.com.br/inteligencia-artificial/a-importancia-dos-prompt-patterns-na-experiencia-do-usuario](https://imasters.com.br/inteligencia-artificial/a-importancia-dos-prompt-patterns-na-experiencia-do-usuario)
+- [https://www.patronus.ai/llm-testing/advanced-prompt-engineering-techniques](https://www.patronus.ai/llm-testing/advanced-prompt-engineering-techniques)
+- [https://aws.amazon.com/what-is/prompt-engineering/](https://aws.amazon.com/what-is/prompt-engineering/)
+- [https://learnprompting.org/docs/advanced/thought_generation/step_back_prompting](https://learnprompting.org/docs/advanced/thought_generation/step_back_prompting)
+- [https://www.promptingguide.ai/techniques/prompt_chaining](https://www.promptingguide.ai/techniques/prompt_chaining)
+- [https://academy.openai.com/public/clubs/work-users-ynjqu/resources/prompting](https://academy.openai.com/public/clubs/work-users-ynjqu/resources/prompting)
+- [https://www.oneusefulthing.org/p/working-with-ai-two-paths-to-prompting](https://www.oneusefulthing.org/p/working-with-ai-two-paths-to-prompting)
+- [https://www.speechieadventures.com/post/providing-support-using-two-step-prompting-in-speech-therapy](https://www.speechieadventures.com/post/providing-support-using-two-step-prompting-in-speech-therapy)
+- [https://www.linkedin.com/pulse/first-principles-generating-llm-prompts-product-managers-savage](https://www.linkedin.com/pulse/first-principles-generating-llm-prompts-product-managers-savage)
+
+### Prompt Layering
+
+
+### Self Consistency
+
+
+### Iterative Prompting
+
+
+### Self Ask Prompting
