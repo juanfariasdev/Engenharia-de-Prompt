@@ -141,3 +141,8 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://efagundes.com/blog/ia-engenharia-erosao-cognitiva/](https://efagundes.com/blog/ia-engenharia-erosao-cognitiva/)
 - [https://www.reddit.com/r/LLMDevs/comments/1mw9o1j/how_do_you_manage_memory_and_context_size_in/](https://www.reddit.com/r/LLMDevs/comments/1mw9o1j/how_do_you_manage_memory_and_context_size_in/)
 - [https://www.databricks.com/br/glossary/prompt-engineering](https://www.databricks.com/br/glossary/prompt-engineering)
+
+
+### Chain of Thought
+- [https://www.datacamp.com/tutorial/chain-of-thought-prompting](https://www.datacamp.com/tutorial/chain-of-thought-prompting)
+- [https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/](https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/)

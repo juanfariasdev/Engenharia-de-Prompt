@@ -151,8 +151,13 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 8. **Persona do Usuario**: É uma técnica de prompt na qual você define explicitamente o perfil de quem vai consumir a resposta. [**Acessar**](/Tecnicas/7-persona-do-usuario.md)
 9. **Role Prompting**: É uma técnica de prompt na qual instrui explicitamente o modelo de IA a assumir um papel específico, profissão ou especialidade. [**Acessar**](/Tecnicas/8-role-prompting.md)
 10. **Ancoragem de Memória**: É uma técnica que você reafirma e reintroduz fatos críticos, instruções, contexto ou restrições em cada novo turno de conversa. [**Acessar**](/Tecnicas/9-ancoragem-de-memoria.md)
-11. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexo[**Acessar**](/Tecnicas/10-chain-of-thought.md)
+11. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexo. [**Acessar**](/Tecnicas/10-chain-of-thought.md)
+12. **Prompt de 2 passos**: É uma técnica em que você divide a tarefa em duas partes. [**Acessar**](/Tecnicas/11-prompt-de-2-passos.md)
+13. **Prompt Layering**: É uma técnica quebrar uma tarefa complexa em várias etapas sequenciais de prompts [**Acessar**](/Tecnicas/12-prompt-layering.md)
+14. **Self-Consistency**: É a técnica de pedir para a IA gerar várias respostas diferentes para o mesmo prompt. [**Acessar**](/Tecnicas/13-self-consistency.md)
+15. **Iterative Prompting**: É a técnica de ajustar a resposta da IA em ciclos curtos [**Acessar**](/Tecnicas/14-iterative-prompting.md)
 
+16. **Self-Ask Prompting**: xx [**Acessar**](/Tecnicas/15-self-ask-prompting.md)
 
 ## Few-Shot vs Zero-Shot: Quando Escolher?
 
