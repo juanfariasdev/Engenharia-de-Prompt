@@ -156,8 +156,8 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 13. **Prompt Layering**: É uma técnica quebrar uma tarefa complexa em várias etapas sequenciais de prompts [**Acessar**](/Tecnicas/12-prompt-layering.md)
 14. **Self-Consistency**: É a técnica de pedir para a IA gerar várias respostas diferentes para o mesmo prompt. [**Acessar**](/Tecnicas/13-self-consistency.md)
 15. **Iterative Prompting**: É a técnica de ajustar a resposta da IA em ciclos curtos [**Acessar**](/Tecnicas/14-iterative-prompting.md)
-
-16. **Self-Ask Prompting**: xx [**Acessar**](/Tecnicas/15-self-ask-prompting.md)
+16. **Self-Ask Prompting**: É uma técnica que instrui o modelo a fazer perguntas para si mesmo para melhorar sua resposta. [**Acessar**](/Tecnicas/15-self-ask-prompting.md)
+17. **RAG**: É uma técnica que combina o modelo com busca de dados externos para mais precisão [**Acessar**](/Tecnicas/16-rag_retrieval.md)
 
 ## Few-Shot vs Zero-Shot: Quando Escolher?
 
@@ -227,3 +227,38 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 | **Chance de alucinação IA** | Maior | Menor |
 
 ***
+
+## Próximos Passos
+
+Quando few-shot ainda não for suficiente, considere técnicas mais avançadas:
+
+1. **Chain of Thought (CoT)**: Peça ao modelo "pensar em etapas" para problemas lógicos ou matemáticos
+2. **Self-Refinement**: Solicite que o modelo critique e melhore sua própria resposta iterativamente
+3. **RAG (Retrieval-Augmented Generation)**: Combine o modelo com busca de dados externos para mais precisão
+4. **Fine-tuning**: Retreine o modelo com seus dados específicos (para casos críticos onde tudo mais falhar)
+5. **Prompting Maiêutico**: Faça o modelo explicar seu raciocínio para melhorar respostas
+6. **Tree of Thought**: Explore múltiplos caminhos de raciocínio simultaneamente
+
+## Técnicas Relacionadas e Complementares
+
+### Self-Ask Prompting
+O modelo **gera automaticamente suas próprias perguntas de acompanhamento** em vez de você fornecê-las. Combine com follow-ups adicionais para resultados ainda melhores.
+
+### Chain of Thought (CoT)
+Combine follow-ups com CoT para obter respostas que mostrem o passo-a-passo do raciocínio.
+
+### Iterative Refinement
+Estruture follow-ups como **ciclos de feedback contínuos**, cada um construindo melhor sobre o anterior.
+
+### Feedback Loops
+Use follow-ups como **feedback loops formais** onde você avalia, comenta e pede melhorias específicas.
+
+***
+
+## Próximos Passos
+
+1. **Combine com Chain of Thought**: Peça ao modelo "pensar em etapas" durante follow-ups
+2. **Implemente versionamento**: Salve diferentes versões de respostas para comparar
+3. **Crie templates de follow-up**: Desenvolva templates padrão para tarefas recorrentes
+4. **Automatize quando possível**: Use APIs para estruturar follow-ups programaticamente
+5. **Documente padrões**: Mantenha registro de quais follow-ups funcionam melhor para cada tipo de tarefa

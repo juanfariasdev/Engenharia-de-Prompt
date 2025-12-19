@@ -181,3 +181,15 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 
 ### Self Ask Prompting
 - [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+
+### RAG
+- [https://www.promptingguide.ai/techniques/rag](https://www.promptingguide.ai/techniques/rag)
+- [https://arxiv.org/abs/2403.10446](https://arxiv.org/abs/2403.10446)
+- [https://www.promptingguide.ai/research/rag](https://www.promptingguide.ai/research/rag)
+- [https://arxiv.org/html/2502.12462v1](https://arxiv.org/html/2502.12462v1)
+- [https://www.reddit.com/r/Rag/comments/1pcdhfs/your_rag_prompts/](https://www.reddit.com/r/Rag/comments/1pcdhfs/your_rag_prompts/)
+- [https://aws.amazon.com/what-is/retrieval-augmented-generation/](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+- [https://customgpt.ai/rag-vs-prompt-engineering/](https://customgpt.ai/rag-vs-prompt-engineering/)
+- [https://itrexgroup.com/blog/how-does-rag-improve-the-accuracy-of-llm-responses/](https://itrexgroup.com/blog/how-does-rag-improve-the-accuracy-of-llm-responses/)
+- [https://www.scoutos.com/blog/top-5-llm-prompts-for-retrieval-augmented-generation-rag](https://www.scoutos.com/blog/top-5-llm-prompts-for-retrieval-augmented-generation-rag)
+- [https://www.k2view.com/blog/rag-vs-fine-tuning-vs-prompt-engineering/](https://www.k2view.com/blog/rag-vs-fine-tuning-vs-prompt-engineering/)
