@@ -170,12 +170,14 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://www.linkedin.com/pulse/first-principles-generating-llm-prompts-product-managers-savage](https://www.linkedin.com/pulse/first-principles-generating-llm-prompts-product-managers-savage)
 
 ### Prompt Layering
-
+- [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
 
 ### Self Consistency
-
+- [https://www.datacamp.com/tutorial/chain-of-thought-prompting](https://www.datacamp.com/tutorial/chain-of-thought-prompting)
 
 ### Iterative Prompting
-
+- [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+- [https://www.datacamp.com/tutorial/prompt-chaining-llm](https://www.datacamp.com/tutorial/prompt-chaining-llm)
 
 ### Self Ask Prompting
+- [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
