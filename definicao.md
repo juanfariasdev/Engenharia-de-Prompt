@@ -137,3 +137,41 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 - **Self-Refinement**: IA gera resposta, critica a si mesma e melhora iterativamente.
 
 - **Prompting Maiêutico**: Solicitar explicações sobre respostas já fornecidas.
+
+***
+
+### Técnicas
+1. **Zero-Shot Prompting**: Sem exemplos, apenas instruções claras. [**Acessar**](/Tecnicas/1-zero-shot.md)
+2. **Few-Shot Prompting**: Forneça 2-10 exemplos para máxima precisão. [**Acessar**](/Tecnicas/2-few-shot.md)
+3. **One-Shot Prompting**: É uma variação do Few-Shot, diferindo apenas pela quantidade de exemplos (um único exemplo). Por isso, não será documentado separadamente.
+4. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
+5. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
+
+
+## Few-Shot vs Zero-Shot: Quando Escolher?
+
+| Cenário | Melhor opção | Por quê |
+|---------|-------------|--------|
+| **Tarefa muito simples ("O que é uma API?")** | Zero-Shot | Não precisa de exemplos |
+| **Precisa de formato específico** | Few-Shot | Exemplos garantem consistência |
+| **Quer economizar tokens** | Zero-Shot | Few-Shot consome mais tokens |
+| **Prototipagem rápida** | Zero-Shot | Setup imediato |
+| **Alta qualidade é crítica** | Few-Shot | Desempenho significativamente melhor |
+| **Processamento em lote** | Few-Shot | Consistência em múltiplas respostas |
+| **Tarefa nova ou inédita** | Zero-Shot | Flexibilidade para o desconhecido |
+
+***
+
+## Comparação: Zero-Shot vs Few-Shot vs One-Shot
+
+| Critério | Zero-Shot | One-Shot | Few-Shot |
+|----------|-----------|----------|----------|
+| **Exemplos necessários** | Nenhum | 1 exemplo | 2-10 exemplos |
+| **Qualidade de resposta** | Boa para tarefas simples | Melhor | Excelente |
+| **Tokens consumidos** | Menor | Moderado | Maior |
+| **Tempo de setup** | Imediato | Rápido | Moderado |
+| **Custo** | Mais barato | Moderado | Mais caro |
+| **Melhor para** | Prototipagem e testes | Formato consistente | Máxima precisão |
+
+***
+
