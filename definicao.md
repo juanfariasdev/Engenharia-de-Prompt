@@ -144,8 +144,9 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 1. **Zero-Shot Prompting**: Sem exemplos, apenas instruções claras. [**Acessar**](/Tecnicas/1-zero-shot.md)
 2. **Few-Shot Prompting**: Forneça 2-10 exemplos para máxima precisão. [**Acessar**](/Tecnicas/2-few-shot.md)
 3. **One-Shot Prompting**: É uma variação do Few-Shot, diferindo apenas pela quantidade de exemplos (um único exemplo). Por isso, não será documentado separadamente.
-4. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
-5. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
+4. **Follow-up**: É um **processo conversacional contínuo** onde cada novo prompt constrói sobre o anterior, permitindo iteração e melhoria progressiva. [**Acessar**](/Tecnicas/3-follow-up.md)
+5. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
+6. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
 
 
 ## Few-Shot vs Zero-Shot: Quando Escolher?
@@ -174,4 +175,17 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 | **Melhor para** | Prototipagem e testes | Formato consistente | Máxima precisão |
 
 ***
+## Follow-Up Prompting vs Outras Técnicas
 
+| Aspecto | Zero-Shot | Few-Shot | Follow-Up | Self-Ask |
+|--------|-----------|----------|-----------|----------|
+| **Número de iterações** | 1 | 1 | 3-10+ | 1-2 |
+| **Tokens consumidos** | Muito baixo | Moderado | Alto | Moderado |
+| **Profundidade de análise** | Superficial | Moderada | Muito profunda | Profunda |
+| **Tempo de execução** | Muito rápido | Rápido | Lento | Moderado |
+| **Engajamento necessário** | Baixo | Baixo | Alto | Baixo |
+| **Melhor para** | Respostas rápidas | Consistência | Análise profunda | Problemas lógicos |
+| **Clareza do raciocínio** | Moderada | Moderada | Muito alta | Muito alta |
+| **Flexibilidade** | Baixa | Baixa | Muito alta | Moderada |
+
+***

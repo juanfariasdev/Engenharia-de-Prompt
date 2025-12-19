@@ -3,6 +3,13 @@ Atualmente estou fazendo alguns cursos sobre IA, e Engenharia de Prompt.
 Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + Conhecimento pessoal. 
 
 
+## Cursos
+- [Engenharia de Prompt Rocketseat](https://app.rocketseat.com.br/journey/engenharia-de-prompt/overview)
+
+
+## Links
+
+### Definição
 [https://www.youtube.com/watch?v=1VDcke66TRE](https://www.youtube.com/watch?v=1VDcke66TRE)
 [https://posdigital.pucpr.br/blog/engenharia-prompt](https://posdigital.pucpr.br/blog/engenharia-prompt)
 [https://blog.dsacademy.com.br/comparativo-tecnico-e-casos-de-uso-fine-tuning-rag-e-engenharia-de-prompt-em-llms/](https://blog.dsacademy.com.br/comparativo-tecnico-e-casos-de-uso-fine-tuning-rag-e-engenharia-de-prompt-em-llms/)
@@ -17,3 +24,49 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 [https://www.green.com.br/blog/engenharia-de-prompt-o-que-e-e-como-funciona/](https://www.green.com.br/blog/engenharia-de-prompt-o-que-e-e-como-funciona/)
 [https://www.promptingguide.ai/pt/introduction/examples](https://www.promptingguide.ai/pt/introduction/examples)
 [https://www.youtube.com/watch?v=vPHk6X00874](https://www.youtube.com/watch?v=vPHk6X00874)
+
+### Zero-Shot Prompting
+[https://www.datacamp.com/pt/tutorial/zero-shot-prompting](https://www.datacamp.com/pt/tutorial/zero-shot-prompting)
+[https://fvivas.com/tecnica-zero-shot-prompting/](https://fvivas.com/tecnica-zero-shot-prompting/)
+[https://www.topfreeprompts.com/resources/zero-shot-vs-one-shot-vs-few-shot-prompting-completecomparison-guide](https://www.topfreeprompts.com/resources/zero-shot-vs-one-shot-vs-few-shot-prompting-completecomparison-guide)
+[https://shieldbase.ai/blog/zero-shot-vs-one-shot-vs-few-shot-prompting](https://shieldbase.ai/blog/zero-shot-vs-one-shot-vs-few-shot-prompting)
+[https://www.aprendizartificial.com/zero-shot-prompting-voce-sabe-o-que-e-isso/](https://www.aprendizartificial.com/zero-shot-prompting-voce-sabe-o-que-e-isso/)
+[https://www.vellum.ai/blog/zero-shot-vs-few-shot-prompting-a-guide-with-examples](https://www.vellum.ai/blog/zero-shot-vs-few-shot-prompting-a-guide-with-examples)
+[https://learn.microsoft.com/pt-pt/dotnet/ai/conceptual/zero-shot-learning](https://learn.microsoft.com/pt-pt/dotnet/ai/conceptual/zero-shot-learning)
+[https://www.ibm.com/think/topics/zero-shot-prompting](https://www.ibm.com/think/topics/zero-shot-prompting)
+[https://www.promptingguide.ai/techniques/zeroshot](https://www.promptingguide.ai/techniques/zeroshot)
+[https://www.promptingguide.ai/pt/techniques/zeroshot](https://www.promptingguide.ai/pt/techniques/zeroshot)
+
+
+### Few-Shot Prompting
+[https://www.datacamp.com/pt/tutorial/few-shot-prompting](https://www.datacamp.com/pt/tutorial/few-shot-prompting)
+[https://www.dio.me/articles/few-shot-prompting-apresentando-o-potencial-da-geracao-de-texto-com-poucos-dados](https://www.dio.me/articles/few-shot-prompting-apresentando-o-potencial-da-geracao-de-texto-com-poucos-dados)
+[https://docs.aws.amazon.com/pt_br/nova/latest/userguide/prompting-examples.html](https://docs.aws.amazon.com/pt_br/nova/latest/userguide/prompting-examples.html)
+[https://learnprompting.org/docs/basics/few_shot](https://learnprompting.org/docs/basics/few_shot)
+[https://lilys.ai/notes/pt/prompt-engineering-20251025/zero-shot-one-shot-few-shot-prompting](https://lilys.ai/notes/pt/prompt-engineering-20251025/zero-shot-one-shot-few-shot-prompting)
+[https://www.promptingguide.ai/pt/techniques/fewshot](https://www.promptingguide.ai/pt/techniques/fewshot)
+[https://treinamentosaf.com.br/zero-shot-vs-few-shot-learning-qual-usar-em-prompts-guia-pratico-2025/](https://treinamentosaf.com.br/zero-shot-vs-few-shot-learning-qual-usar-em-prompts-guia-pratico-2025/)
+[https://www.promptingguide.ai/es/techniques/fewshot](https://www.promptingguide.ai/es/techniques/fewshot)
+[https://www.promptingguide.ai/techniques/fewshot](https://www.promptingguide.ai/techniques/fewshot)
+[https://iacomcafe.com.br/engenharia-de-prompt-para-llms/](https://iacomcafe.com.br/engenharia-de-prompt-para-llms/)
+
+### Follow-Up Prompting
+[https://kirenz.github.io/generative-ai/prompting-advanced/prompting-follow-up.html](https://kirenz.github.io/generative-ai/prompting-advanced/prompting-follow-up.html)
+[https://relevanceai.com/prompt-engineering/master-iterative-prompting-to-improve-ai-interactions](https://relevanceai.com/prompt-engineering/master-iterative-prompting-to-improve-ai-interactions)
+[https://shieldbase.ai/glossary/iterative-prompting](https://shieldbase.ai/glossary/iterative-prompting)
+[https://relevanceai.com/prompt-engineering/master-self-ask-prompting-for-effective-problem-solving](https://relevanceai.com/prompt-engineering/master-self-ask-prompting-for-effective-problem-solving)
+[https://learnprompting.org/docs/advanced/few_shot/self_ask](https://learnprompting.org/docs/advanced/few_shot/self_ask)
+[https://fvivas.com/en/self-ask-prompting-technique/](https://fvivas.com/en/self-ask-prompting-technique/)
+[https://python.useinstructor.com/prompting/zero_shot/self_ask/](https://python.useinstructor.com/prompting/zero_shot/self_ask/)
+[https://www.ibm.com/br-pt/think/topics/prompt-engineering-techniques](https://www.ibm.com/br-pt/think/topics/prompt-engineering-techniques)
+[https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)
+[https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
+[https://solides.com.br/blog/follow-up/](https://solides.com.br/blog/follow-up/)
+[https://portalprompts.com.br/chat-gpt/comercial-e-vendas/30-prompts-com-inteligencia-artificial-para-follow-up-de-clientes](https://portalprompts.com.br/chat-gpt/comercial-e-vendas30-prompts-com-inteligencia-artificial-para-follow-up-de-clientes)
+[https://cloud.google.com/discover/what-is-prompt-engineering](https://cloud.google.com/discover/what-is-prompt-engineering)
+[https://www.approach.com.br/blog/o-que-e-follow-up/](https://www.approach.com.br/blog/o-que-e-follow-up/)
+[https://www.pipedrive.com/pt/blog/modelos-de-acompanhamento-de-vendas](https://www.pipedrive.com/pt/blog/modelos-de-acompanhamento-de-vendas)
+[https://community.openai.com/t/suggested-follow-up-questions/121278](https://community.openai.com/t/suggested-follow-up-questions/121278)
+[https://openai.com/index/evaluating-chain-of-thought-monitorability/](https://openai.com/index/evaluating-chain-of-thought-monitorability/)
+[https://www.datacamp.com/tutorial/chain-of-thought-prompting](https://www.datacamp.com/tutorial/chain-of-thought-prompting)
+[https://dev.to/vinicius3w/engenharia-de-prompt-a-arte-de-conversar-com-a-inteligencia-artificial-noambiente-de-negocio-3mfj](https://dev.to/vinicius3w/engenharia-de-prompt-a-arte-de-conversar-com-a-inteligencia-artificial-noambiente-de-negocio-3mfj)
