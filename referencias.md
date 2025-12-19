@@ -95,3 +95,17 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://www.reddit.com/r/OpenAI/comments/1f72prz/advanced_ai_prompt_refinement_tool/](https://www.reddit.com/r/OpenAI/comments/1f72prz/advanced_ai_prompt_refinement_tool/)
 - [https://www.dio.me/articles/saiba-fazer-as-perguntas-certas-explorando-a-engenharia-de-prompts](https://www.dio.me/articles/saiba-fazer-as-perguntas-certas-explorando-a-engenharia-de-prompts)
 - [https://www.redhat.com/pt-br/blog/tips-for-gen-ai-prompts](https://www.redhat.com/pt-br/blog/tips-for-gen-ai-prompts)
+
+
+### Verificação Cognitiva
+- [https://ai.unknownarts.co/patterns/cognitive-verifier/](https://ai.unknownarts.co/patterns/cognitive-verifier/   )
+- [https://quiker.com.br/engenharia-de-prompts-guia-completo/](https://quiker.com.br/engenharia-de-prompts-guia-completo/)
+- [https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/](https://elicit.com/blog/factored-verification-detecting-and-reducing-hallucinations-in-frontier-modelsusing-ai-supervision/)
+- [https://en.wikipedia.org/wiki/Self-verification](https://en.wikipedia.org/wiki/Self-verification)
+- [https://www.reddit.com/r/PromptEngineering/comments/1peoz6q/prompt_engineering_my_hierarchical_cognitive/](https://www.reddit.com/r/PromptEngineering/comments/1peoz6q/prompt_engineering_my_hierarchical_cognitive/)
+- [https://www.dio.me/articles/prompt-engineering-basics-o-guia-completo-para-dominar-a-arte-de-conversar-com-chatgpt-73f9758fbcb5](https://www.dio.me/articles/prompt-engineering-basics-o-guia-completo-para-dominar-a-arte-de-conversar-com-chatgpt-73f9758fbcb5)
+- [https://www.reddit.com/r/PromptEngineering/comments/1kbl9h2/prompt_for_the_001_diagnose_your_ai_identity/](https://www.reddit.com/r/PromptEngineering/comments/1kbl9h2/prompt_for_the_001_diagnose_your_ai_identity/)
+- [https://nocodestartup.io/guia-completo-engenharia-de-prompt/](https://nocodestartup.io/guia-completo-engenharia-de-prompt/)
+- [https://en.wikipedia.org/wiki/Self-verification_theory](https://en.wikipedia.org/wiki/Self-verification_theory)
+- [https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/](https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/)
+

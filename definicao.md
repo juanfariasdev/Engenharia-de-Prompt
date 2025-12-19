@@ -67,7 +67,7 @@ Seja técnico mas acessível, como se estivesse mentorand um desenvolvedor junio
 - Mantenha compatibilidade com Node.js 21+
 - Máximo 500 linhas de código novo
 
----
+***
 
 [AQUI VOCÊ COLA SEU CÓDIGO]
 ```
@@ -147,8 +147,11 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 4. **Follow-up**: É um **processo conversacional contínuo** onde cada novo prompt constrói sobre o anterior, permitindo iteração e melhoria progressiva. [**Acessar**](/Tecnicas/3-follow-up.md)
 5. **Meta-Prompting**: É uma técnica de criação de prompt. [**Acessar**](/Tecnicas/4-meta-prompting.md)
 6. **Refinamento de Pergunta**: É uma técnica de engenharia de prompt na qual você aprimora e estrutura uma pergunta inicial para torná-la mais clara, específica e orientada aos resultados desejados. [**Acessar**](/Tecnicas/5-refinamento-de-pergunta.md)
-7. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
-8. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
+7. **Verificação Cognitiva**: É uma técnica que instrui o modelo de IA a pensar criticamente sobre seu próprio pensamento [**Acessar**](/Tecnicas/6-verificacao-cognitiva.md)
+8. **Persona do Usuario**: xx [**Acessar**](/Tecnicas/7-persona-do-usuario.md)
+9. **Role Prompting**: xx [**Acessar**](/Tecnicas/8-role-prompting.md)
+10. **Ancoragem de Memória**: xx [**Acessar**](/Tecnicas/9-ancoragem-de-memoria.md)
+11. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexo[**Acessar**](/Tecnicas/10-chain-of-thought.md)
 
 
 ## Few-Shot vs Zero-Shot: Quando Escolher?
