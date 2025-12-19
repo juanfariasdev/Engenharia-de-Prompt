@@ -145,8 +145,10 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 2. **Few-Shot Prompting**: Forneça 2-10 exemplos para máxima precisão. [**Acessar**](/Tecnicas/2-few-shot.md)
 3. **One-Shot Prompting**: É uma variação do Few-Shot, diferindo apenas pela quantidade de exemplos (um único exemplo). Por isso, não será documentado separadamente.
 4. **Follow-up**: É um **processo conversacional contínuo** onde cada novo prompt constrói sobre o anterior, permitindo iteração e melhoria progressiva. [**Acessar**](/Tecnicas/3-follow-up.md)
-5. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
-6. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
+5. **Meta-Prompting**: É uma técnica de criação de prompt. [**Acessar**](/Tecnicas/4-meta-prompting.md)
+6. **Refinamento de Pergunta**: É uma técnica de engenharia de prompt na qual você aprimora e estrutura uma pergunta inicial para torná-la mais clara, específica e orientada aos resultados desejados. [**Acessar**](/Tecnicas/5-refinamento-de-pergunta.md)
+7. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexos
+8. **Prompt Refinement**: Ajuste a redação das instruções iterativamente
 
 
 ## Few-Shot vs Zero-Shot: Quando Escolher?
@@ -205,3 +207,15 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 
 ***
 
+## Comparação: Pergunta Vaga vs Pergunta Refinada
+
+| Aspecto | Vaga | Refinada |
+|--------|------|----------|
+| **Exemplo** | "Como aprender IA?" | "Quero aprender prompt engineering, tenho 3h/semana, 6 meses, foco prático" |
+| **Tempo até resposta útil** | Múltiplas iterações | 1 iteração |
+| **Qualidade da resposta** | 30-40% aproveitável | 80-90% aproveitável |
+| **Contexto fornecido** | Mínimo | Abundante |
+| **Especificidade** | Baixa | Alta |
+| **Chance de alucinação IA** | Maior | Menor |
+
+***
