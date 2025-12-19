@@ -109,3 +109,14 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://en.wikipedia.org/wiki/Self-verification_theory](https://en.wikipedia.org/wiki/Self-verification_theory)
 - [https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/](https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/)
 
+### Persona do usuário
+-[https://fvivas.com/tecnica-persona-based-prompting/](https://fvivas.com/tecnica-persona-based-prompting/)
+-[https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/](https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/)
+-[https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores](https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores)
+-[https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/](https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/)
+-[https://skimai.com/pt/personas-na-engenharia-rapida/](https://skimai.com/pt/personas-na-engenharia-rapida/)
+-[https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia](https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia)
+-[https://arxiv.org/html/2508.13047v1](https://arxiv.org/html/2508.13047v1)
+-[https://www.delve.ai/pt/blog/criar-personas-com-chatgpt](https://www.delve.ai/pt/blog/criar-personas-com-chatgpt)
+-[https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
+-[https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/](https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/)
