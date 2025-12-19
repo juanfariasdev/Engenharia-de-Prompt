@@ -120,3 +120,9 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 -[https://www.delve.ai/pt/blog/criar-personas-com-chatgpt](https://www.delve.ai/pt/blog/criar-personas-com-chatgpt)
 -[https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
 -[https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/](https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/)
+
+
+### Role Prompting
+- [https://fvivas.com/tecnica-persona-based-prompting/](https://fvivas.com/tecnica-persona-based-prompting/)
+- [https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
+- [https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/](https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/)

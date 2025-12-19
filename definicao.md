@@ -149,7 +149,7 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 6. **Refinamento de Pergunta**: É uma técnica de prompt na qual você aprimora e estrutura uma pergunta inicial para torná-la mais clara, específica e orientada aos resultados desejados. [**Acessar**](/Tecnicas/5-refinamento-de-pergunta.md)
 7. **Verificação Cognitiva**: É uma técnica que instrui o modelo de IA a pensar criticamente sobre seu próprio pensamento. [**Acessar**](/Tecnicas/6-verificacao-cognitiva.md)
 8. **Persona do Usuario**: É uma técnica de prompt na qual você define explicitamente o perfil de quem vai consumir a resposta. [**Acessar**](/Tecnicas/7-persona-do-usuario.md)
-9. **Role Prompting**: xx [**Acessar**](/Tecnicas/8-role-prompting.md)
+9. **Role Prompting**: É uma técnica de prompt na qual instrui explicitamente o modelo de IA a assumir um papel específico, profissão ou especialidade [**Acessar**](/Tecnicas/8-role-prompting.md)
 10. **Ancoragem de Memória**: xx [**Acessar**](/Tecnicas/9-ancoragem-de-memoria.md)
 11. **Chain of Thought**: Peça ao modelo para "pensar em etapas" em problemas complexo[**Acessar**](/Tecnicas/10-chain-of-thought.md)
 
