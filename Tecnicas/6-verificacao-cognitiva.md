@@ -313,12 +313,3 @@ Perguntas críticas:
 ## Impacto Prático
 
 **Reduz alucinações em 35-50%** em tarefas complexas. Para decisões críticas, a diferença entre "boa o suficiente" e "confiável" é enorme.
-
-***
-
-## Próximos Passos
-
-1. **Factored Verification**: Decompor em afirmações individuais
-2. **Multi-model supervision**: Modelo fraco verifica modelo forte  
-3. **Automated pipelines**: Integre em fluxos de trabalho críticos
-4. **Human-in-the-loop**: Combine verificação automática + validação humana
