@@ -25,6 +25,7 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://www.promptingguide.ai/pt/introduction/examples](https://www.promptingguide.ai/pt/introduction/examples)
 - [https://www.youtube.com/watch?v=vPHk6X00874](https://www.youtube.com/watch?v=vPHk6X00874)
 
+
 ### Zero-Shot Prompting
 - [https://www.datacamp.com/pt/tutorial/zero-shot-prompting](https://www.datacamp.com/pt/tutorial/zero-shot-prompting)
 - [https://fvivas.com/tecnica-zero-shot-prompting/](https://fvivas.com/tecnica-zero-shot-prompting/)
@@ -109,20 +110,34 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 - [https://en.wikipedia.org/wiki/Self-verification_theory](https://en.wikipedia.org/wiki/Self-verification_theory)
 - [https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/](https://www.blip.ai/blog/inteligencia-artificial/prompt-engineering/)
 
+
 ### Persona do usuário
--[https://fvivas.com/tecnica-persona-based-prompting/](https://fvivas.com/tecnica-persona-based-prompting/)
--[https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/](https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/)
--[https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores](https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores)
--[https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/](https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/)
--[https://skimai.com/pt/personas-na-engenharia-rapida/](https://skimai.com/pt/personas-na-engenharia-rapida/)
--[https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia](https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia)
--[https://arxiv.org/html/2508.13047v1](https://arxiv.org/html/2508.13047v1)
--[https://www.delve.ai/pt/blog/criar-personas-com-chatgpt](https://www.delve.ai/pt/blog/criar-personas-com-chatgpt)
--[https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
--[https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/](https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/)
+- [https://fvivas.com/tecnica-persona-based-prompting/](https://fvivas.com/tecnica-persona-based-prompting/)
+- [https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/](https://hub.asimov.academy/tutorial/publico-persona-e-exemplo-em-um-prompt-guia-de-engenhariade-prompts/)
+- [https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores](https://oceanno.com.br/prompt-writing/estruturando-prompts-resultados-melhores)
+- [https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/](https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/)
+- [https://skimai.com/pt/personas-na-engenharia-rapida/](https://skimai.com/pt/personas-na-engenharia-rapida/)
+- [https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia](https://rocketseat.com.br/blog/artigos/post/engenharia-de-prompts-para-times-de-tecnologia)
+- [https://arxiv.org/html/2508.13047v1](https://arxiv.org/html/2508.13047v1)
+- [https://www.delve.ai/pt/blog/criar-personas-com-chatgpt](https://www.delve.ai/pt/blog/criar-personas-com-chatgpt)
+- [https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
+- [https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/](https://analisemacro.com.br/data-science/introducao-a-prompt-engineering-para-inteligencia-artificial/)
 
 
 ### Role Prompting
 - [https://fvivas.com/tecnica-persona-based-prompting/](https://fvivas.com/tecnica-persona-based-prompting/)
 - [https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/](https://www.reddit.com/r/PromptEngineering/comments/18pgk13/prompting_method_i_came_up_with_i_call_it_persona/)
 - [https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/](https://www.robertodiasduarte.com.br/role-prompting-em-ia-quando-usar-personas-potencializa-ouprejudica/)
+
+
+### Ancoragem de Memória
+- [https://prompton.wordpress.com/2025/07/14/-anchor-your-ais-brain-master-contextual-memory-anchoring-in-12-examples-😱/](https://prompton.wordpress.com/2025/07/14/-anchor-your-ais-brain-master-contextual-memory-anchoring-in-12-examples-😱/)
+- [https://apxml.com/courses/langchain-production-llm/chapter-3-advanced-memory-management/context-window-management](https://apxml.com/courses/langchain-production-llm/chapter-3-advanced-memory-management/context-window-management)
+- [https://relevanceai.com/prompt-engineering/utilize-memory-of-thought-prompting-for-better-recall](https://relevanceai.com/prompt-engineering/utilize-memory-of-thought-prompting-for-better-recall)
+- [https://www.reddit.com/r/ChatGPTPro/comments/1ong2wt/what_if_an_ai_could_carry_its_logic_and_memory/](https://www.reddit.com/r/ChatGPTPro/comments/1ong2wt/what_if_an_ai_could_carry_its_logic_and_memory/)
+- [https://www.youtube.com/watch?v=iBMvd4U4UEw](https://www.youtube.com/watch?v=iBMvd4U4UEw)
+- [https://www.reddit.com/r/ChatGPTPromptGenius/comments/1ktjk0p/i_build_a_prompt_that_can_make_any_prompt_10x/](https://www.reddit.com/r/ChatGPTPromptGenius/comments/1ktjk0p/i_build_a_prompt_that_can_make_any_prompt_10x/)
+- [https://dev.to/heltonss/prompt-engineering-na-pratica-um-guia-para-devs-3oh2](https://dev.to/heltonss/prompt-engineering-na-pratica-um-guia-para-devs-3oh2)
+- [https://efagundes.com/blog/ia-engenharia-erosao-cognitiva/](https://efagundes.com/blog/ia-engenharia-erosao-cognitiva/)
+- [https://www.reddit.com/r/LLMDevs/comments/1mw9o1j/how_do_you_manage_memory_and_context_size_in/](https://www.reddit.com/r/LLMDevs/comments/1mw9o1j/how_do_you_manage_memory_and_context_size_in/)
+- [https://www.databricks.com/br/glossary/prompt-engineering](https://www.databricks.com/br/glossary/prompt-engineering)
