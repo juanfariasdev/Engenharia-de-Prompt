@@ -70,3 +70,16 @@ Isso tudo é minha documentação sobre o que aprendi nos cursos + Pesquisas + C
 [https://openai.com/index/evaluating-chain-of-thought-monitorability/](https://openai.com/index/evaluating-chain-of-thought-monitorability/)
 [https://www.datacamp.com/tutorial/chain-of-thought-prompting](https://www.datacamp.com/tutorial/chain-of-thought-prompting)
 [https://dev.to/vinicius3w/engenharia-de-prompt-a-arte-de-conversar-com-a-inteligencia-artificial-noambiente-de-negocio-3mfj](https://dev.to/vinicius3w/engenharia-de-prompt-a-arte-de-conversar-com-a-inteligencia-artificial-noambiente-de-negocio-3mfj)
+
+
+### Meta-Prompt
+[https://www.marcelo.sabbatini.com/o-poder-do-meta-prompt-2/](https://www.marcelo.sabbatini.com/o-poder-do-meta-prompt-2/)
+[https://www.ibm.com/br-pt/think/topics/meta-prompting](https://www.ibm.com/br-pt/think/topics/meta-prompting)
+[https://www.usinadepesquisa.com/?p=6171](https://www.usinadepesquisa.com/?p=6171)
+[https://www.ibm.com/es-es/think/topics/meta-prompting](https://www.ibm.com/es-es/think/topics/meta-prompting)
+[https://www.youtube.com/watch?v=6C-AFEoQvrk](https://www.youtube.com/watch?v=6C-AFEoQvrk)
+[https://www.youtube.com/watch?v=nde4uuoj70Q](https://www.youtube.com/watch?v=nde4uuoj70Q)
+[https://www.alura.com.br/artigos/engenharia-prompt](https://www.alura.com.br/artigos/engenharia-prompt)
+[https://www.promptingguide.ai/pt/introduction/examples](https://www.promptingguide.ai/pt/introduction/examples)
+[https://posdigital.pucpr.br/blog/engenharia-prompt](https://posdigital.pucpr.br/blog/engenharia-prompt)
+[https://www.canvasgroup.com/blog/el-meta-prompt](https://www.canvasgroup.com/blog/el-meta-prompt)

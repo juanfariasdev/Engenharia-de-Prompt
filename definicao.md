@@ -189,3 +189,19 @@ Algumas técnicas que complementam a engenharia de prompt incluem:
 | **Flexibilidade** | Baixa | Baixa | Muito alta | Moderada |
 
 ***
+
+## Diferenças: Meta-Prompt vs Few-Shot vs Zero-Shot
+
+| Aspecto | Zero-Shot | Few-Shot | Meta-Prompt |
+|--------|-----------|----------|-----------|
+| **Abordagem** | Instrução direta | Exemplos | Cria a instrução |
+| **Complexidade** | Baixa | Moderada | Alta |
+| **Reutilização** | Limitada | Boa | Excelente |
+| **Consistência** | Média | Boa | Muito alta |
+| **Custo (tokens)** | Menor | Moderado | Maior inicial |
+| **Flexibilidade** | Alta | Moderada | Muito alta |
+| **Tempo de setup** | Imediato | Rápido | Moderado |
+| **Melhor para** | Respostas rápidas | Tarefas simples | Automação em larga escala |
+
+***
+
